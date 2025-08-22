@@ -1,0 +1,111 @@
+/* Root Css */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Icons+Outlined');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-color: #191919;
+    --card-bg: #064663;
+    --text-color-primary: #fafafa;
+}
+
+body{
+    background-color: var(--bg-color);
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: var(--bg-color);
+    box-shadow: 0px 0px 20px 0px #2a2a2a;
+}
+
+.heading-1{
+    font-size: 3rem;
+    color: #fff;
+}
+
+.movie-list-wrapper{
+   display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card-container{
+  
+     padding: 20px;
+    background: #f4f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 10px;
+    flex-basis: 20%;
+    max-width: 280px;
+}
+
+.movie-name{
+    text-align: center;
+    padding: 40px;
+    font-size: 30px;
+}
+
+.movie-name strong{
+    font-size: 14px;
+}
+
+.extra-info{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 10px;
+    align-items: center;
+}
+
+.star-rating{
+    display: flex;
+    align-items: center;
+    grid-gap: 4px;
+}
+
+.search-container{
+  text-align: right;
+}
+
+.input{
+    background-color: transparent;
+    border: 2px solid var(--card-bg);
+    border-radius: 4px;
+    padding: 8px;
+    color: var(--text-color-primary);
+    font-size: 1.25rem;
+    width: 22%;
+}
+
+.input:nth-child(2){
+  margin: 0px 12px;
+}
+
+.rating-select{
+    background-color: transparent;
+    border: 4px;
+    padding: 8px;
+    font-size: 1.20rem;
+     border: 2px solid var(--card-bg);
+    border-radius: 4px;
+    color: var(--text-color-primary);
+    margin-left: 20px;
+
+}
+
+.rating-select option{
+    color: #191919;
+}
